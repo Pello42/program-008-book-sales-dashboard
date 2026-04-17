@@ -1,0 +1,736 @@
+{
+  "totals": {
+    "revenue": 27248342.06,
+    "profit": 14041542.99,
+    "cost": 13206799.07,
+    "quantity": 997063,
+    "transactions": 411232
+  },
+  "by_year": {
+    "2003": {
+      "revenue": 327807.6,
+      "profit": 184622.05,
+      "cost": 143185.55,
+      "quantity": 13646
+    },
+    "2004": {
+      "revenue": 450618.3,
+      "profit": 251530.68,
+      "cost": 199087.62,
+      "quantity": 17627
+    },
+    "2005": {
+      "revenue": 547799.06,
+      "profit": 303148.18,
+      "cost": 244650.88,
+      "quantity": 20933
+    },
+    "2006": {
+      "revenue": 691259.01,
+      "profit": 378530.94,
+      "cost": 312728.07,
+      "quantity": 25998
+    },
+    "2007": {
+      "revenue": 1652763.06,
+      "profit": 896651.06,
+      "cost": 756112.0,
+      "quantity": 56135
+    },
+    "2008": {
+      "revenue": 2219976.15,
+      "profit": 1180909.2,
+      "cost": 1039066.95,
+      "quantity": 72060
+    },
+    "2009": {
+      "revenue": 2148988.38,
+      "profit": 1126033.8,
+      "cost": 1022954.58,
+      "quantity": 71443
+    },
+    "2010": {
+      "revenue": 3170112.29,
+      "profit": 1596459.08,
+      "cost": 1573653.21,
+      "quantity": 111037
+    },
+    "2011": {
+      "revenue": 3051124.88,
+      "profit": 1492779.27,
+      "cost": 1558345.61,
+      "quantity": 111495
+    },
+    "2012": {
+      "revenue": 3314928.66,
+      "profit": 1629674.26,
+      "cost": 1685254.4,
+      "quantity": 123867
+    },
+    "2013": {
+      "revenue": 3520254.14,
+      "profit": 1778326.94,
+      "cost": 1741927.2,
+      "quantity": 133731
+    },
+    "2014": {
+      "revenue": 3208927.04,
+      "profit": 1668192.67,
+      "cost": 1540734.37,
+      "quantity": 124198
+    },
+    "2015": {
+      "revenue": 2943783.49,
+      "profit": 1554684.86,
+      "cost": 1389098.63,
+      "quantity": 114893
+    }
+  },
+  "by_quarter": {
+    "2003Q1": {
+      "revenue": 30447.0,
+      "profit": 17182.0,
+      "quantity": 1275
+    },
+    "2003Q2": {
+      "revenue": 70787.22,
+      "profit": 39819.35,
+      "quantity": 2941
+    },
+    "2003Q3": {
+      "revenue": 83187.65,
+      "profit": 46813.11,
+      "quantity": 3469
+    },
+    "2003Q4": {
+      "revenue": 143385.73,
+      "profit": 80807.59,
+      "quantity": 5961
+    },
+    "2004Q1": {
+      "revenue": 42160.2,
+      "profit": 23691.64,
+      "quantity": 1655
+    },
+    "2004Q2": {
+      "revenue": 96969.53,
+      "profit": 54120.63,
+      "quantity": 3785
+    },
+    "2004Q3": {
+      "revenue": 115430.51,
+      "profit": 64295.39,
+      "quantity": 4516
+    },
+    "2004Q4": {
+      "revenue": 196058.06,
+      "profit": 109423.02,
+      "quantity": 7671
+    },
+    "2005Q1": {
+      "revenue": 51512.22,
+      "profit": 28743.91,
+      "quantity": 1965
+    },
+    "2005Q2": {
+      "revenue": 116927.81,
+      "profit": 64591.75,
+      "quantity": 4468
+    },
+    "2005Q3": {
+      "revenue": 139211.15,
+      "profit": 76896.19,
+      "quantity": 5334
+    },
+    "2005Q4": {
+      "revenue": 240147.88,
+      "profit": 132916.33,
+      "quantity": 9166
+    },
+    "2006Q1": {
+      "revenue": 67294.95,
+      "profit": 36972.53,
+      "quantity": 2519
+    },
+    "2006Q2": {
+      "revenue": 147988.88,
+      "profit": 80948.52,
+      "quantity": 5568
+    },
+    "2006Q3": {
+      "revenue": 174864.34,
+      "profit": 95572.04,
+      "quantity": 6577
+    },
+    "2006Q4": {
+      "revenue": 301110.84,
+      "profit": 165037.85,
+      "quantity": 11334
+    },
+    "2007Q1": {
+      "revenue": 158045.92,
+      "profit": 86167.48,
+      "quantity": 5325
+    },
+    "2007Q2": {
+      "revenue": 354638.72,
+      "profit": 191895.86,
+      "quantity": 12091
+    },
+    "2007Q3": {
+      "revenue": 419313.31,
+      "profit": 226990.74,
+      "quantity": 14256
+    },
+    "2007Q4": {
+      "revenue": 720765.11,
+      "profit": 391596.98,
+      "quantity": 24463
+    },
+    "2008Q1": {
+      "revenue": 209127.95,
+      "profit": 111280.03,
+      "quantity": 6782
+    },
+    "2008Q2": {
+      "revenue": 474513.05,
+      "profit": 252282.41,
+      "quantity": 15394
+    },
+    "2008Q3": {
+      "revenue": 562508.13,
+      "profit": 299131.0,
+      "quantity": 18272
+    },
+    "2008Q4": {
+      "revenue": 973827.02,
+      "profit": 518215.76,
+      "quantity": 31612
+    },
+    "2009Q1": {
+      "revenue": 201004.43,
+      "profit": 105296.28,
+      "quantity": 6682
+    },
+    "2009Q2": {
+      "revenue": 459244.53,
+      "profit": 240714.31,
+      "quantity": 15250
+    },
+    "2009Q3": {
+      "revenue": 542793.28,
+      "profit": 284314.88,
+      "quantity": 18032
+    },
+    "2009Q4": {
+      "revenue": 945946.14,
+      "profit": 495708.33,
+      "quantity": 31479
+    },
+    "2010Q1": {
+      "revenue": 293391.06,
+      "profit": 147424.24,
+      "quantity": 10266
+    },
+    "2010Q2": {
+      "revenue": 676733.42,
+      "profit": 340821.41,
+      "quantity": 23671
+    },
+    "2010Q3": {
+      "revenue": 801525.07,
+      "profit": 403761.52,
+      "quantity": 28047
+    },
+    "2010Q4": {
+      "revenue": 1398462.74,
+      "profit": 704451.91,
+      "quantity": 49053
+    },
+    "2011Q1": {
+      "revenue": 291950.14,
+      "profit": 143120.11,
+      "quantity": 10604
+    },
+    "2011Q2": {
+      "revenue": 647951.5,
+      "profit": 316972.42,
+      "quantity": 23683
+    },
+    "2011Q3": {
+      "revenue": 770064.47,
+      "profit": 376192.51,
+      "quantity": 28163
+    },
+    "2011Q4": {
+      "revenue": 1341158.77,
+      "profit": 656494.23,
+      "quantity": 49045
+    },
+    "2012Q1": {
+      "revenue": 311155.74,
+      "profit": 152719.02,
+      "quantity": 11544
+    },
+    "2012Q2": {
+      "revenue": 705886.88,
+      "profit": 346730.31,
+      "quantity": 26370
+    },
+    "2012Q3": {
+      "revenue": 837327.48,
+      "profit": 411398.19,
+      "quantity": 31323
+    },
+    "2012Q4": {
+      "revenue": 1460558.56,
+      "profit": 718826.74,
+      "quantity": 54630
+    },
+    "2013Q1": {
+      "revenue": 327702.8,
+      "profit": 165602.96,
+      "quantity": 12402
+    },
+    "2013Q2": {
+      "revenue": 755907.5,
+      "profit": 382073.96,
+      "quantity": 28652
+    },
+    "2013Q3": {
+      "revenue": 891129.61,
+      "profit": 450313.35,
+      "quantity": 33825
+    },
+    "2013Q4": {
+      "revenue": 1545514.23,
+      "profit": 780336.67,
+      "quantity": 58852
+    },
+    "2014Q1": {
+      "revenue": 300262.93,
+      "profit": 156082.72,
+      "quantity": 11583
+    },
+    "2014Q2": {
+      "revenue": 683520.49,
+      "profit": 355112.45,
+      "quantity": 26425
+    },
+    "2014Q3": {
+      "revenue": 813074.34,
+      "profit": 422785.09,
+      "quantity": 31454
+    },
+    "2014Q4": {
+      "revenue": 1412069.28,
+      "profit": 734212.41,
+      "quantity": 54736
+    },
+    "2015Q1": {
+      "revenue": 276958.44,
+      "profit": 146550.73,
+      "quantity": 10796
+    },
+    "2015Q2": {
+      "revenue": 629091.28,
+      "profit": 332181.57,
+      "quantity": 24540
+    },
+    "2015Q3": {
+      "revenue": 747706.33,
+      "profit": 394877.74,
+      "quantity": 29193
+    },
+    "2015Q4": {
+      "revenue": 1290027.44,
+      "profit": 681074.82,
+      "quantity": 50364
+    }
+  },
+  "by_channel": {
+    "Bricks": {
+      "revenue": 16181922.33,
+      "profit": 9708267.58,
+      "quantity": 457232
+    },
+    "eBook": {
+      "revenue": 822246.93,
+      "profit": 699609.5,
+      "quantity": 82307
+    },
+    "Online": {
+      "revenue": 10244172.8,
+      "profit": 3633665.91,
+      "quantity": 457524
+    }
+  },
+  "by_category": {
+    "General Excel": {
+      "revenue": 16756525.36,
+      "profit": 8583947.34,
+      "quantity": 623584
+    },
+    "PivotTable": {
+      "revenue": 5260904.7,
+      "profit": 2733092.67,
+      "quantity": 187120
+    },
+    "Macros": {
+      "revenue": 2468868.35,
+      "profit": 1283319.59,
+      "quantity": 78925
+    },
+    "Charting": {
+      "revenue": 2075682.23,
+      "profit": 1077610.97,
+      "quantity": 73057
+    },
+    "What's new": {
+      "revenue": 348926.92,
+      "profit": 178922.56,
+      "quantity": 18120
+    },
+    "Stats": {
+      "revenue": 314332.52,
+      "profit": 165694.19,
+      "quantity": 13750
+    },
+    "Formulas": {
+      "revenue": 20759.22,
+      "profit": 17663.0,
+      "quantity": 2078
+    },
+    "History": {
+      "revenue": 2342.76,
+      "profit": 1292.67,
+      "quantity": 429
+    }
+  },
+  "by_region": {
+    "West": {
+      "revenue": 7651949.14,
+      "profit": 4003363.03,
+      "quantity": 291594
+    },
+    "Northeast": {
+      "revenue": 5431068.75,
+      "profit": 2840699.49,
+      "quantity": 206700
+    },
+    "ArLaTxOk": {
+      "revenue": 4041329.91,
+      "profit": 2053599.01,
+      "quantity": 142353
+    },
+    "Midwest": {
+      "revenue": 3966169.58,
+      "profit": 2015448.52,
+      "quantity": 139627
+    },
+    "Southeast": {
+      "revenue": 2723915.99,
+      "profit": 1383845.42,
+      "quantity": 95923
+    },
+    "Southwest": {
+      "revenue": 2285514.8,
+      "profit": 1161287.26,
+      "quantity": 80434
+    },
+    "Plains": {
+      "revenue": 1148393.89,
+      "profit": 583300.26,
+      "quantity": 40432
+    }
+  },
+  "by_level": {
+    "Intermediate": {
+      "revenue": 26085226.81,
+      "profit": 13444884.01,
+      "quantity": 932306
+    },
+    "Beginner": {
+      "revenue": 770822.07,
+      "profit": 395702.85,
+      "quantity": 44371
+    },
+    "Guru": {
+      "revenue": 392293.18,
+      "profit": 200956.13,
+      "quantity": 20386
+    }
+  },
+  "by_publisher": {
+    "QUE": {
+      "revenue": 18114349.66,
+      "profit": 9332426.38,
+      "quantity": 622920
+    },
+    "HMB": {
+      "revenue": 9133992.4,
+      "profit": 4709116.61,
+      "quantity": 374143
+    }
+  },
+  "by_citytier": {
+    "A": {
+      "revenue": 8377600.11,
+      "profit": 4328070.14,
+      "quantity": 308188
+    },
+    "B": {
+      "revenue": 6418296.11,
+      "profit": 3301140.35,
+      "quantity": 233761
+    },
+    "C": {
+      "revenue": 12452445.84,
+      "profit": 6412332.5,
+      "quantity": 455114
+    }
+  },
+  "top_books": [
+    {
+      "id": 44,
+      "revenue": 3606525.1,
+      "profit": 1844922.28,
+      "quantity": 114186,
+      "title": "Special Edition Using Excel 2007",
+      "category": "General Excel"
+    },
+    {
+      "id": 26,
+      "revenue": 3016758.56,
+      "profit": 1543553.67,
+      "quantity": 95512,
+      "title": "Learn Excel 97-2007 from MrExcel",
+      "category": "General Excel"
+    },
+    {
+      "id": 11,
+      "revenue": 3001917.0,
+      "profit": 1515645.62,
+      "quantity": 103740,
+      "title": "Excel 2010 In Depth",
+      "category": "General Excel"
+    },
+    {
+      "id": 25,
+      "revenue": 2500627.28,
+      "profit": 1261913.1,
+      "quantity": 86488,
+      "title": "Learn Excel 2007-2010 from MrExcel",
+      "category": "General Excel"
+    },
+    {
+      "id": 34,
+      "revenue": 1506516.13,
+      "profit": 815372.79,
+      "quantity": 43347,
+      "title": "Pivot Table Data Crunching 2003",
+      "category": "PivotTable"
+    },
+    {
+      "id": 12,
+      "revenue": 1427603.62,
+      "profit": 738446.78,
+      "quantity": 51158,
+      "title": "Excel 2013 in Depth",
+      "category": "General Excel"
+    },
+    {
+      "id": 35,
+      "revenue": 1287139.04,
+      "profit": 658826.9,
+      "quantity": 46386,
+      "title": "Pivot Table Data Crunching 2007",
+      "category": "PivotTable"
+    },
+    {
+      "id": 13,
+      "revenue": 1149000.6,
+      "profit": 590293.04,
+      "quantity": 57776,
+      "title": "Excel for Auditors",
+      "category": "General Excel"
+    },
+    {
+      "id": 36,
+      "revenue": 1078593.54,
+      "profit": 547810.53,
+      "quantity": 42246,
+      "title": "Pivot Table Data Crunching 2010",
+      "category": "PivotTable"
+    },
+    {
+      "id": 22,
+      "revenue": 890977.95,
+      "profit": 492513.87,
+      "quantity": 49967,
+      "title": "Guerilla Data Analysis Using Microsoft Excel",
+      "category": "General Excel"
+    }
+  ],
+  "by_year_channel": {
+    "2003": {
+      "Bricks": 278677.37,
+      "Online": 49130.23
+    },
+    "2004": {
+      "Bricks": 373897.89,
+      "Online": 76720.41
+    },
+    "2005": {
+      "Bricks": 443832.04,
+      "Online": 103967.02
+    },
+    "2006": {
+      "Bricks": 543741.08,
+      "Online": 147517.93
+    },
+    "2007": {
+      "Bricks": 1251110.4,
+      "eBook": 7162.83,
+      "Online": 394489.83
+    },
+    "2008": {
+      "Bricks": 1579737.85,
+      "eBook": 12097.89,
+      "Online": 628140.41
+    },
+    "2009": {
+      "Bricks": 1457021.92,
+      "eBook": 12857.13,
+      "Online": 679109.33
+    },
+    "2010": {
+      "Bricks": 1864448.4,
+      "eBook": 29610.36,
+      "Online": 1276053.53
+    },
+    "2011": {
+      "Bricks": 1581384.53,
+      "eBook": 45684.27,
+      "Online": 1424056.08
+    },
+    "2012": {
+      "Bricks": 1671410.39,
+      "eBook": 88571.34,
+      "Online": 1554946.93
+    },
+    "2013": {
+      "Bricks": 1827117.2,
+      "eBook": 164585.25,
+      "Online": 1528551.69
+    },
+    "2014": {
+      "Bricks": 1713287.49,
+      "eBook": 221508.27,
+      "Online": 1274131.28
+    },
+    "2015": {
+      "Bricks": 1596255.77,
+      "eBook": 240169.59,
+      "Online": 1107358.13
+    }
+  },
+  "years": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+  ],
+  "quarters": [
+    "2003Q1",
+    "2003Q2",
+    "2003Q3",
+    "2003Q4",
+    "2004Q1",
+    "2004Q2",
+    "2004Q3",
+    "2004Q4",
+    "2005Q1",
+    "2005Q2",
+    "2005Q3",
+    "2005Q4",
+    "2006Q1",
+    "2006Q2",
+    "2006Q3",
+    "2006Q4",
+    "2007Q1",
+    "2007Q2",
+    "2007Q3",
+    "2007Q4",
+    "2008Q1",
+    "2008Q2",
+    "2008Q3",
+    "2008Q4",
+    "2009Q1",
+    "2009Q2",
+    "2009Q3",
+    "2009Q4",
+    "2010Q1",
+    "2010Q2",
+    "2010Q3",
+    "2010Q4",
+    "2011Q1",
+    "2011Q2",
+    "2011Q3",
+    "2011Q4",
+    "2012Q1",
+    "2012Q2",
+    "2012Q3",
+    "2012Q4",
+    "2013Q1",
+    "2013Q2",
+    "2013Q3",
+    "2013Q4",
+    "2014Q1",
+    "2014Q2",
+    "2014Q3",
+    "2014Q4",
+    "2015Q1",
+    "2015Q2",
+    "2015Q3",
+    "2015Q4"
+  ],
+  "channels": [
+    "Bricks",
+    "eBook",
+    "Online"
+  ],
+  "categories": [
+    "Charting",
+    "General Excel",
+    "Stats",
+    "What's new",
+    "PivotTable",
+    "History",
+    "Macros",
+    "Formulas"
+  ],
+  "regions": [
+    "Northeast",
+    "West",
+    "Midwest",
+    "ArLaTxOk",
+    "Southwest",
+    "Southeast",
+    "Plains"
+  ],
+  "levels": [
+    "Intermediate",
+    "Beginner",
+    "Guru"
+  ]
+}
